@@ -12,14 +12,16 @@ Python environments tested so far:
 * Python 3.7.5 / pip 19.3.1
 
 Installation / upgrade:
-* 'pip install aerisapisdk'
-* 'pip install --upgrade aerisapisdk'
+~~~
+$ pip install aerisapisdk
+$ pip install --upgrade aerisapisdk
+~~~
 
 
 Run:
 ~~~
->aeriscli (Runs this way because aericli script gets installed in python/bin or python/scripts directory)
->python -m aerisapisdk.cli (Run via module command)
+$ aeriscli (Runs this way because aericli script gets installed in python/bin or python/scripts directory)
+$ python -m aerisapisdk.cli (Run via module command)
 ~~~
 
 ## Test command
@@ -30,6 +32,6 @@ For nearly all commands, you will need to configure the sdk with information abo
 Run the config command and log into the AerPort portal in order to identify your account number and API key.
 You must configure the tool with at least one device ID in order to complete the configuration.
 ~~~
->aeriscli config
+$ aeriscli config
 ~~~
 
