@@ -24,8 +24,16 @@ $ aeriscli (Runs this way because aericli script gets installed in python/bin or
 $ python -m aerisapisdk.cli (Run via module command)
 ~~~
 
-## Test command
-This is the most simple command you can run without any configuration
+## Ping command
+This is the most simple command you can run without any configuration.
+
+~~~
+$ aeriscli ping
+Checking all api endpoints ...
+Endpoint is alive: https://aeradminapi.aeris.com/AerAdmin_WS_5_0/rest/
+Endpoint is alive: https://aertrafficapi.aeris.com/
+Endpoint is alive: https://api.aerframe.aeris.com/registration/v2/1/applications
+~~~
 
 ## Configuration command
 For nearly all commands, you will need to configure the sdk with information about your Aeris account.
