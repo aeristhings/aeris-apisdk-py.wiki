@@ -24,6 +24,26 @@ $ aeriscli (Runs this way because aericli script gets installed in python/bin or
 $ python -m aerisapisdk.cli (Run via module command)
 ~~~
 
+## Usage information
+The --help option can be used at any level to get more information about usage
+
+~~~
+$ aeriscli --help
+Usage: aeriscli [OPTIONS] COMMAND [ARGS]...
+
+Options:
+  -v, --verbose             Verbose output
+  -cfg, --config-file TEXT  Path to aservices config file.
+  --help                    Show this message and exit.
+
+Commands:
+  aeradmin    AerAdmin API Services
+  aerframe    AerFrame API Services
+  aertraffic  AerTraffic API Services
+  config      Set up the configuration for using this tool
+  ping        Simple ping of the api endpoints
+~~~
+
 ## Ping command
 This is the most simple command you can run without any configuration.
 
