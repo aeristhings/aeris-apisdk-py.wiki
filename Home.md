@@ -63,3 +63,36 @@ You must configure the tool with at least one device ID in order to complete the
 $ aeriscli config
 ~~~
 
+## AerAdmin command
+Used to interact with the AerAdmin API
+
+~~~
+$  aeriscli aeradmin --help
+Usage: aeriscli aeradmin [OPTIONS] COMMAND [ARGS]...
+
+  AerAdmin API Services
+
+Options:
+  --help  Show this message and exit.
+
+Commands:
+  device   AerAdmin get device details
+  network  AerAdmin get device network details
+~~~
+
+## AerTraffic command
+Used to interact with the AerTraffic API
+
+~~~
+$  aeriscli aertraffic --help
+Usage: aeriscli aertraffic [OPTIONS] COMMAND [ARGS]...
+
+  AerTraffic API Services
+
+Options:
+  --help  Show this message and exit.
+
+Commands:
+  devicesummaryreport
+~~~
+
