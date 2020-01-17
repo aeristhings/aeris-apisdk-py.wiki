@@ -63,7 +63,7 @@ You must configure the tool with at least one device ID in order to complete the
 $ aeriscli config
 ~~~
 
-## AerAdmin command
+## AerAdmin commands
 Used to interact with the AerAdmin API
 
 ~~~
@@ -80,7 +80,7 @@ Commands:
   network  AerAdmin get device network details
 ~~~
 
-## AerTraffic command
+## AerTraffic commands
 Used to interact with the AerTraffic API
 
 ~~~
@@ -96,3 +96,51 @@ Commands:
   devicesummaryreport
 ~~~
 
+## AerFrame commands
+Used to interact with the AerFrame API
+
+~~~
+$  aeriscli aerframe --help
+Usage: aeriscli aerframe [OPTIONS] COMMAND [ARGS]...
+
+  AerFrame API Services
+
+Options:
+  --help  Show this message and exit.
+
+Commands:
+  application   AerFrame application commands
+  channel       AerFrame notification channel commands
+  init          Initialize application, notification channel, and...
+  network       AerFrame network commands
+  sms           AerFrame SMS commands
+  subscription  AerFrame subscription commands
+~~~
+
+### AerFrame Initialize
+
+~~~
+$  aeriscli aerframe init
+aerframesdk application exists. App ID: 0019d9eb-325c-f04c-6c35-bedc73637e4e
+SDK channel exists. Channel ID: 001ab21b-91bb-8302-3bdd-f41d0597a6f2
+~~~
+
+### AerFrame Send SMS
+
+~~~
+$  aeriscli aerframe sms send
+AerFrame sms commands
+Sent SMS:
+{
+    "address": [
+        "204043396465339"
+    ],
+    "senderAddress": "aerframesdk",
+    "senderName": "aerframesdk",
+    "outboundSMSTextMessage": {
+        "message": "Test from aerframesdk."
+    },
+    "clientCorrelator": "123456",
+    "resourceURL": "https://api.aerframe.aeris.com/smsmessaging/v2/1/outbound/aerframesdk/requests/001ec873-443a-0567-46c3-2ceb24b7d646"
+}
+~~~
