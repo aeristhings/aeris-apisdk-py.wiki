@@ -125,11 +125,16 @@ Commands:
 ~~~
 
 ### AerFrame Initialize
+This command provides the simple way to fully initialize aerframe so it is ready to send an SMS. It creates an aerframe application named 'aerframesdk', creates a notification channel, and creates a subscription.
 
 ~~~
 $  aeriscli aerframe init
-aerframesdk application exists. App ID: 0019d9eb-325c-f04c-6c35-bedc73637e4e
-SDK channel exists. Channel ID: 001ab21b-91bb-8302-3bdd-f41d0597a6f2
+aerframesdk application does not exist
+Created application aerframesdk
+aerframesdk channel does not exist
+Created notification channel for aerframesdk
+aerframesdk has no outbound (MT-DR) subscriptions.
+Created outbound (MT-DR) subscription for aerframesdk
 ~~~
 
 ### AerFrame Send SMS
