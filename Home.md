@@ -15,6 +15,10 @@ Installation / upgrade:
 ~~~
 $ pip install aerisapisdk
 $ pip install --upgrade aerisapisdk
+
+Alternatively:
+$ pip3 install aerisapisdk
+$ pip3 install --upgrade aerisapisdk
 ~~~
 
 
@@ -22,6 +26,9 @@ Run:
 ~~~
 $ aeriscli (Runs this way because aericli script gets installed in python/bin or python/scripts directory)
 $ python -m aerisapisdk.cli (Run via module command)
+
+Alternatively:
+$ python3 -m aerisapisdk.cli (Run via module command)
 ~~~
 
 ## Usage information
