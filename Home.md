@@ -1,6 +1,6 @@
 # aerisapisdk python package wiki
 
-This package is intended to provide both an SDK and CLI for the Aeris connectivity apis.
+This package is intended to provide both an SDK and CLI for the Aeris connectivity APIs.
 
 ## Installation
 
@@ -57,13 +57,15 @@ This is the most simple command you can run without any configuration.
 ~~~
 $ aeriscli ping
 Checking all api endpoints ...
+Checking all api endpoints ...
 Endpoint is alive: https://aeradminapi.aeris.com/AerAdmin_WS_5_0/rest/
 Endpoint is alive: https://aertrafficapi.aeris.com/
 Endpoint is alive: https://api.aerframe.aeris.com/registration/v2/1/applications
+Endpoint is alive: https://longpoll.aerframe.aeris.com
 ~~~
 
 ## Configuration command
-For nearly all commands, you will need to configure the sdk with information about your Aeris account.
+For nearly all commands, you will need to configure the SDK with information about your Aeris account.
 Run the config command and log into the AerPort portal in order to identify your account number and API key.
 You must configure the tool with at least one device ID in order to complete the configuration.
 ~~~
@@ -125,7 +127,7 @@ Commands:
 ~~~
 
 ### AerFrame Initialize
-This command provides the simple way to fully initialize aerframe so it is ready to send an SMS. It creates an aerframe application named 'aerframesdk', creates a notification channel, and creates a subscription.
+This command provides the simple way to fully initialize AerFrame so it is ready to send an SMS. It creates an AerFrame application named 'aerframesdk', creates a notification channel, and creates a subscription.
 
 ~~~
 $  aeriscli aerframe init
