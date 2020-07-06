@@ -1,6 +1,8 @@
 # aerisapisdk python package wiki
 
-This package is intended to provide both an SDK and CLI for the Aeris connectivity APIs.
+This package is intended to provide both an SDK and CLI for the Aeris connectivity APIs. It can also serve as sample code for customers to write their own integrations to Aeris APIs.
+
+This is not production code. There is no formal support provided by Aeris for this SDK.
 
 ## Installation
 
